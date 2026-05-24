@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TotoWars - Скачать игру</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0a0a1a, #1a1a3e);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 20px;
+            border: 2px solid #00ff88;
+            max-width: 400px;
+            width: 100%;
+        }
+        h1 {
+            font-size: 40px;
+            background: linear-gradient(45deg, #00ff88, #00b4d8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+        }
+        .emoji { font-size: 60px; margin-bottom: 15px; }
+        p { color: #aaa; margin: 10px 0; font-size: 16px; }
+        .btn {
+            display: block;
+            padding: 18px;
+            background: #00ff88;
+            color: #000;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 15px 0;
+            cursor: pointer;
+            border: none;
+            width: 100%;
+            text-decoration: none;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #00ff88;
+            color: #00ff88;
+        }
+        .info {
+            color: #666;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">⚔️</div>
+        <h1>TotoWars</h1>
+        <p>BedWars 3D • 16 команд • ИИ боты</p>
+        <a href="#" class="btn" onclick="downloadGame()">📥 СКАЧАТЬ ИГРУ</a>
+        <a href="#info" class="btn btn-outline">📖 КАК ИГРАТЬ</a>
+        <div class="info" id="info">
+            <p>1. Скачайте HTML файл</p>
+            <p>2. Откройте в браузере</p>
+            <p>3. Кликните по экрану</p>
+            <p>4. Играйте! 🎮</p>
+        </div>
+    </div>
+    <script>
+        function downloadGame() {
+            alert('🎉 Скачивание началось!\n\nОткройте файл в браузере чтобы играть!');
+            const html = '<html><body style="background:#0a0a1a;color:white;text-align:center;padding-top:100px;font-family:Arial"><h1>⚔️ TotoWars</h1><p>Игра загружена!</p><p style="color:#00ff88">Откройте этот файл в браузере</p></body></html>';
+            const blob = new Blob([html], {type:'text/html'});
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'TotoWars.html';
+            a.click();
+        }
+    </script>
+</body>
+          </html>
